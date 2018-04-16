@@ -1,4 +1,4 @@
-# DBwrapper -- a thread safe no sql database wrapper, now support redis, will support more later
+
 
 ## build status    
 ### master-branch :  [![Build Status](https://travis-ci.org/maxcong001/DBwrapper.svg?branch=master)](https://travis-ci.org/maxcong001/DBwrapper)    
@@ -11,7 +11,7 @@ Copyright Max Cong.
 ## Overview
 DBwrapper provide a abstract layer of no-sql database. Now support Redis.    
 It provide thread safe, easy to use API for user.    
-Here is the high-level arch of DBwrapper: 
+Here is the high-level arch of DBwrapper([DBwrapper](https://github.com/maxcong001/DBwrapper/blob/master/doc/html/DBwrapper.html)): 
 ![DBwrapper arch](https://github.com/maxcong001/DBwrapper/blob/master/doc/image/dbwrapper.png)
 
 ## dependancy
