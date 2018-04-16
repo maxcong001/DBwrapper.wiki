@@ -11,12 +11,14 @@ Copyright Max Cong.
 ## Overview
 DBwrapper provide a abstract layer of no-sql database. Now support Redis.    
 It provide thread safe, easy to use API for user.    
-Here is the high-level arch of DBwrapper([DBwrapper](https://github.com/maxcong001/DBwrapper/blob/master/doc/html/DBwrapper.html)): 
+Here is the high-level arch of DBwrapper: 
 ![DBwrapper arch](https://github.com/maxcong001/DBwrapper/blob/master/doc/image/dbwrapper.png)
 
 ## dependancy
 
-1. libevent(this is for timer service)
+1. libevent
+2. boost
+3. C++11
 
 
 ## Documentation
